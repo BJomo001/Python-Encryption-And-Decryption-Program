@@ -1,20 +1,8 @@
-# 🔐 Python Encryption And Decryption Program
+# **🔐 Python Encryption And Decryption Program**
 
 A Python-based encryption and decryption program designed to demonstrate how text can be securely transformed into an unreadable format and restored to its original form.
 
-## 📌 About the Project🎓 Learning Objectives
-
-Through this project, you will explore:
-
-- 🐍 Basic Python programming.
-- 🔤 String manipulation.
-- 📚 Python's built-in `random` module.
-- 🔡 Python's `string` module.
-- 🔄 Loops and conditional logic.
-- 🔑 Character mapping and substitution ciphers.
-- 🔐 Fundamental encryption and decryption concepts.
-
-## 🛡️ Security and Ethical Use
+## **📌 About the Project**
 
 The Python Encryption And Decryption Program is an educational Python project that demonstrates the fundamental concepts of data encryption and decryption.
 
@@ -22,7 +10,7 @@ The program allows users to encrypt messages into encoded text and decrypt previ
 
 🎯 This project introduces basic cryptography concepts and highlights the importance of protecting sensitive information through encryption.
 
-## ✨ Features
+## **✨ Features**
 
 - 🔒 **Text Encryption:** Converts readable text into an encrypted format.
 - 🔓 **Text Decryption:** Restores encrypted text to its original readable form.
@@ -30,14 +18,14 @@ The program allows users to encrypt messages into encoded text and decrypt previ
 - 🔄 **Two-Way Functionality:** Supports both encryption and decryption operations.
 - 🐍 **Simple Implementation:** Developed using Python.
 
-## 🛠️ Technologies Used
+## **🛠️ Technologies Used**
 
 - 🐍 Python 3
 - 🔐 Python cryptography and string-processing techniques, as implemented in the source code.
 
-## 📂 Project Structure
+## **📂 Project Structure**
 
-```text
+```plaintext
 Python-Encryption-And-Decryption-Program/
 │
 ├── Main.py
@@ -45,11 +33,11 @@ Python-Encryption-And-Decryption-Program/
 └── LICENSE
 ```
 
-## ⚙️ Getting Started
+## **⚙️ Getting Started**
 
 Follow these steps to run the project locally.
 
-### Prerequisites
+### **Prerequisites**
 
 You will need:
 
@@ -57,9 +45,9 @@ You will need:
 - Git installed on your computer.
 - A code editor such as Visual Studio Code.
 
-## 📥 Installation
+## **Installation**
 
-### 1️⃣ Clone the Repository
+### **1️⃣ Clone the Repository**
 
 Open your terminal or command prompt and run:
 
@@ -67,13 +55,13 @@ Open your terminal or command prompt and run:
 git clone https://github.com/BJomo001/Python-Encryption-And-Decryption-Program.git
 ```
 
-### 2️⃣ Navigate to the Project Directory
+### **2️⃣ Navigate to the Project Directory**
 
 ```bash
 cd Python-Encryption-And-Decryption-Program
 ```
 
-### 3️⃣ Run the Program
+### **3️⃣ Run the Program**
 
 Execute the following command:
 
@@ -87,7 +75,7 @@ Alternatively, use:
 python3 Main.py
 ```
 
-## 💻 How It Works
+## **💻 How It Works**
 
 1. 🔤 The program initializes a character set containing uppercase letters, lowercase letters, numbers, punctuation marks, and spaces.
 2. 🔑 It creates a copy of the character set to serve as the encryption key.
@@ -97,9 +85,9 @@ python3 Main.py
 6. 🔓 The program performs the decryption process by reversing the character mapping.
 7. 📄 The decrypted text is displayed in the terminal.
 
-## 📸 Example Output
+## **📸 Example Output**
 
-```text
+```plaintext
 Please enter the text you wish to encrypt: Hello World
 
 Plain Text: Hello World
@@ -111,7 +99,7 @@ Decrypted Text: Hello World
 
 **Note:** The encrypted output varies because the program generates a randomly shuffled key each time it runs.
 
-## ⚠️ Important Notes
+## **⚠️ Important Notes**
 
 - 🔀 The encryption key is randomly generated whenever the program starts.
 - 🔑 The same encryption key is required to decrypt previously encrypted messages.
@@ -119,7 +107,19 @@ Decrypted Text: Hello World
 - 🔐 This is a basic substitution cipher intended for educational purposes.
 - 🛡️ The encryption method is not suitable for protecting sensitive or confidential information.
 
-##
+## **🎓 Learning Objectives**
+
+Through this project, you will explore:
+
+- 🐍 Basic Python programming.
+- 🔤 String manipulation.
+- 📚 Python's built-in `random` module.
+- 🔡 Python's `string` module.
+- 🔄 Loops and conditional logic.
+- 🔑 Character mapping and substitution ciphers.
+- 🔐 Fundamental encryption and decryption concepts.
+
+## **🛡️ Security and Ethical Use**
 
 This project is developed strictly for educational purposes and learning basic cryptography concepts.
 
@@ -127,7 +127,7 @@ The substitution cipher used in this program is not considered secure by modern 
 
 🚫 Do not use this program to protect passwords, financial information, or other sensitive data.
 
-## 🚀 Future Improvements
+## **🚀 Future Improvements**
 
 Potential enhancements include:
 
@@ -138,7 +138,7 @@ Potential enhancements include:
 - 📋 Adding an option to encrypt and decrypt multiple messages.
 - ⚡ Improving error handling and input validation.
 
-## 🤝 Contributing
+## **🤝 Contributing**
 
 Contributions, suggestions, and feedback are welcome!
 
@@ -150,17 +150,15 @@ To contribute:
 4. Push your branch to GitHub.
 5. Open a pull request describing your changes.
 
-## 📜 License
+## **📜 License**
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+This project is licensed under the MIT License. See the LICENSE file for more information.
 
-## 👨‍💻 Author
+## **👨‍💻 Author**
 
 **BJomo001**
 
-🐙 GitHub: [@BJomo001](https://github.com/BJomo001)
-
----
+🐙 GitHub: [@BJomo001](https://github.com/BJomo001?utm_source=chatgpt.com)
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
