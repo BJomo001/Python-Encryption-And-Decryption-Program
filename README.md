@@ -160,6 +160,8 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 🐙 GitHub: [@BJomo001](https://github.com/BJomo001?utm_source=chatgpt.com)
 
+---
+
 ⭐ If you find this project interesting, consider giving the repository a star!
 
 🔐 Learning Python. Exploring Cryptography. Building Secure Systems.
